@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customers - SmartShop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <h2>🏪 SmartShop</h2>
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="products.html">📦 Products</a>
+            <a href="sales.html">💰 Sales</a>
+            <a href="customers.html" class="active">👥 Customers</a>
+            <a href="inventory.html">📋 Inventory</a>
+            <a href="reports.html">📈 Reports</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <h2>Customers</h2>
+            <span>Admin 👤</span>
+        </header>
+
+        <section class="dashboard">
+            <div class="page-header">
+                <div>
+                    <h1>Customers</h1>
+                    <p>Manage your customer records</p>
+                </div>
+                <button class="add-btn" id="addCustomerBtn">
+                    + Add Customer
+                </button>
+            </div>
+
+            <div class="product-form" id="customerForm">
+                <h2>Add New Customer</h2>
+                <input id="custName" placeholder="Customer Name">
+                <input id="custPhone" type="tel" placeholder="Phone Number">
+                <input id="custAddress" placeholder="Address">
+                <button id="saveCustomerBtn">Save Customer</button>
+            </div>
+
+            <div class="recent-sales">
+                <h2>Customer List</h2>
+                <table id="customerTableElement">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>Address</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="customerTable"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

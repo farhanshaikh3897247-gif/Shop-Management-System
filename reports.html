@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports - Shop Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>🏪 SmartShop</h2>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="products.html">📦 Products</a>
+            <a href="sales.html">💰 Sales</a>
+            <a href="customers.html">👥 Customers</a>
+            <a href="inventory.html">📋 Inventory</a>
+            <a href="reports.html" class="active">📈 Reports</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+
+            <h2>Reports</h2>
+
+            <span>Admin 👤</span>
+
+        </header>
+
+
+        <!-- Reports Section -->
+        <section class="dashboard">
+
+            <div class="page-header">
+
+                <div>
+                    <h1>Reports</h1>
+                    <p>View shop sales and performance reports</p>
+                </div>
+
+            </div>
+
+
+            <!-- REPORT CARDS -->
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <h3>Total Sales</h3>
+
+                    <h2 id="reportSales">₹0</h2>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Total Orders</h3>
+
+                    <h2 id="reportOrders">0</h2>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Products Listed</h3>
+
+                    <h2 id="reportProducts">0</h2>
+
+                </div>
+
+
+                <div class="card">
+
+                    <h3>Total Customers</h3>
+
+                    <h2 id="reportCustomers">0</h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- SALES REPORT TABLE -->
+
+            <div class="recent-sales">
+
+                <h2>Sales Report</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Product</th>
+                            <th>Quantity Sold</th>
+                            <th>Price</th>
+                            <th>Total</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="reportSalesTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+
+</html>

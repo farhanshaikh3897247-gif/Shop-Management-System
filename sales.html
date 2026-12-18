@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales - Shop Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>🏪 SmartShop</h2>
+
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="products.html">📦 Products</a>
+            <a href="sales.html" class="active">💰 Sales</a>
+            <a href="customers.html">👥 Customers</a>
+            <a href="inventory.html">📋 Inventory</a>
+            <a href="reports.html">📈 Reports</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+
+            <h2>Sales</h2>
+
+            <span>Admin 👤</span>
+
+        </header>
+
+
+        <!-- Sales Section -->
+        <section class="dashboard">
+
+            <div class="page-header">
+
+                <div>
+                    <h1>Sales</h1>
+                    <p>Record and manage shop sales</p>
+                </div>
+
+                <button type="button" class="add-btn" id="addSaleBtn">
+                    + Add Sale
+                </button>
+
+            </div>
+
+
+            <!-- Add Sale Form -->
+
+            <div class="product-form" id="saleForm">
+
+                <h2>Add New Sale</h2>
+
+                <input
+                    type="text"
+                    id="saleProduct"
+                    placeholder="Product Name"
+                >
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Customer Name"
+                >
+
+                <input
+                    type="number"
+                    id="saleQuantity"
+                    placeholder="Quantity"
+                >
+
+                <input
+                    type="number"
+                    id="salePrice"
+                    placeholder="Price"
+                >
+
+                <button type="button" id="saveSaleBtn">
+                    Save Sale
+                </button>
+
+            </div>
+
+
+            <!-- Sales Table -->
+
+            <div class="recent-sales">
+
+                <h2>Recent Sales</h2>
+
+                <table id="salesTable">
+
+                    <thead>
+
+                        <tr>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                            <th>Total</th>
+                            <th>Actions</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="salesTableBody">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

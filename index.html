@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>🏪 SmartShop</h2>
+
+        <nav>
+            <a href="index.html" class="active">🏠 Dashboard</a>
+            <a href="products.html">📦 Products</a>
+            <a href="sales.html">💰 Sales</a>
+            <a href="customers.html">👥 Customers</a>
+            <a href="inventory.html">📋 Inventory</a>
+            <a href="reports.html">📈 Reports</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+
+            <h2>Dashboard</h2>
+
+        <div>
+            <span>Admin 👤</span>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+
+        </header>
+
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <h1>Welcome to SmartShop 👋</h1>
+
+            <p>Here's what's happening with your shop today.</p>
+
+
+            <!-- Cards -->
+            <div class="cards">
+
+                <!-- Total Sales -->
+                <div class="card">
+
+                    <span>💰</span>
+
+                    <h3>Total Sales</h3>
+
+                    <h2 id="dashboardSales">₹0</h2>
+
+                </div>
+
+
+                <!-- Products -->
+                <div class="card">
+
+                    <span>📦</span>
+
+                    <h3>Products</h3>
+
+                    <h2 id="dashboardProducts">0</h2>
+
+                </div>
+
+
+                <!-- Stock -->
+                <div class="card">
+
+                    <span>📋</span>
+
+                    <h3>Stock Items</h3>
+
+                    <h2 id="dashboardStock">0</h2>
+
+                </div>
+
+
+                <!-- Customers -->
+                <div class="card">
+
+                    <span>👥</span>
+
+                    <h3>Customers</h3>
+
+                    <h2 id="dashboardCustomers">0</h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- Recent Sales -->
+            <div class="recent-sales">
+
+                <h2>Recent Sales</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Amount</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="dashboardSalesTable">
+
+                        <!-- Sales will appear automatically -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
